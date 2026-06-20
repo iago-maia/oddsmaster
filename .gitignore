@@ -1,0 +1,15 @@
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Cache do scraper
+raw_html/
+
+# Banco de dados gerado
+data/

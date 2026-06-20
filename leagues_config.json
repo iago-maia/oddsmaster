@@ -1,0 +1,61 @@
+{
+  "leagues": [
+    {
+      "country": "Brazil",
+      "league": "Serie B",
+      "current_season": 2026,
+      "seasons": [
+        {
+          "season": 2026,
+          "url": "https://www.betexplorer.com/football/brazil/serie-b/results/"
+        },
+        {
+          "season": 2025,
+          "url": "https://www.betexplorer.com/football/brazil/serie-b-superbet-2025/"
+        },
+        {
+          "season": 2024,
+          "url": "https://www.betexplorer.com/football/brazil/serie-b-2024/"
+        }
+      ]
+    },
+    {
+      "country": "Morroco",
+      "league": "Botola Pro",
+      "seasons": [
+        {
+          "season": 2026,
+          "url": "https://www.betexplorer.com/football/morocco/botola-pro/results/"
+        },
+        {
+          "season": 2025,
+          "url": "https://www.betexplorer.com/football/morocco/botola-pro-2024-2025/results/"
+        },
+        {
+          "season": 2024,
+          "url": "https://www.betexplorer.com/football/morocco/botola-pro-2023-2024/results/"
+        }
+      ],
+      "current_season": 2026
+    },
+    {
+      "country": "Canada",
+      "league": "Premier League",
+      "seasons": [
+        {
+          "season": 2026,
+          "url": "https://www.betexplorer.com/football/canada/canadian-premier-league/results/"
+        },
+        {
+          "season": 2025,
+          "url": "https://www.betexplorer.com/football/canada/canadian-premier-league-2025/results/?stage=pWJUXCrq"
+        },
+        {
+          "season": 2024,
+          "url": "https://www.betexplorer.com/football/canada/canadian-premier-league-2024/results/?stage=UTIf3NNt"
+        }
+      ],
+      "current_season": 2026
+    }
+  ]
+}
